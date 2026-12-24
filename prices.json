@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-23T20:17:24.811Z",
+  "updatedAt": "2026-12-24T00:59:38.453Z",
   "prices": {
     "元大台灣50": 87.05,
     "富邦台50": 196.15,
     "元大S&P500": 76.25,
     "富邦NASDAQ": 23.29,
     "元大台灣50正2": 22.3,
-    "Palantir": 207.983,
-    "Invesco QQQ": 278.24,
-    "Tesla": 393.245,
-    "Vanguard VTI": 361.53,
-    "Vanguard VXUS": 77.845,
-    "Nvidia": 139.869,
-    "Vanguard VOO": 674.21,
-    "永豐 TLT": 79.774,
-    "永豐 VTI": 361.53,
-    "永豐 VXUS": 77.845,
-    "國泰 DRAM": 40.725,
-    "國泰 QQQ": 675.83,
-    "國泰 VXUS": 77.845
+    "Palantir": 207.83,
+    "Invesco QQQ": 278.89,
+    "Tesla": 394.02,
+    "Vanguard VTI": 362.11,
+    "Vanguard VXUS": 77.96,
+    "Nvidia": 140.81,
+    "Vanguard VOO": 675.39,
+    "永豐 TLT": 79.89,
+    "永豐 VTI": 362.11,
+    "永豐 VXUS": 77.96,
+    "國泰 DRAM": 40.89,
+    "國泰 QQQ": 677.26,
+    "國泰 VXUS": 77.96
   },
   "fxRate": 32.869
 }
